@@ -22,6 +22,9 @@
 
 </div>
 
+> **Catalysis & chemical engineering companion (this fork):** For experimental manuscripts and literature reviews, see [P-Accept Catalysis](CATALYSIS.md) for blind comparison and evidence-linked independent reviews without unvalidated acceptance probabilities.
+
+
 [![P-Accept v4.1 benchmarks. ICLR 2025 acceptance AUC 0.723, rank correlation 0.937 between evaluators, and architecture award AUC 0.778 compared with 0.529 for direct GPT scoring.](figures/v41_benchmarks.svg)](RESULTS.md)
 
 **An AI reviewer gives your paper 7/10. How would it score the papers that got in?**

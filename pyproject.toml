@@ -35,6 +35,7 @@ experiments = [
 
 [project.scripts]
 p-accept = "p_accept.cli:main"
+p-accept-catalysis = "p_accept.catalysis:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
